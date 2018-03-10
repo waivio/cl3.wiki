@@ -1,6 +1,6 @@
 Welcome to the cl3 wiki!
 # TODO:
-* Improve the README.md
+* Consider breaking out Internals into an Internal module
 * Consider adding JonesCalculus
 * Consider adding SParameters for two port scattering parameters
 
