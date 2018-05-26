@@ -1,7 +1,6 @@
 Welcome to the cl3 wiki!
 # TODO:
 * Consider adding SParameters for two port scattering parameters
-* Promote benchmark results to the README to "Show, don't tell"
 * Investigate Inline vs Inlinable
 * Setup CI if possible
 * Link to books and/or other resources for general Clifford Algebra information
