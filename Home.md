@@ -6,11 +6,74 @@ Welcome to the cl3 wiki!
 * Link to books and/or other resources for general Clifford Algebra information
 * Make Cl3 parametric over the Floating Point numbers (Perhaps a 2.0 feature after my Posit Library is released)
 
-# Test Various Stackage Builds
+# Test Results of Various Stackage Builds
 
+* lts-2.22 for GHC 7.8.4
 * lts-6.35 for GHC 7.10.3
 * lts-9.21 for GHC 8.0.2
 * lts-11.13 for GHC 8.2.2
+* nightly-2018-05-20 for GHC 8.4.2
+
+## lts-2.22 (GHC 7.8.4)
+
+$ ~/.local/bin/stack setup
+
+$ /usr/bin/time -v ~/.local/bin/stack build
+
+	Command being timed: "/home/waivina/.local/bin/stack build"
+	User time (seconds): 270.73
+	System time (seconds): 1.99
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:32.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3642784
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1244615
+	Voluntary context switches: 2746
+	Involuntary context switches: 233
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 720736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+
+### Results
+
+* Compile Space: 3.47 GB
+* Compile Time: 4:32.35
+* Tests: Pass
+* Benchmark: 
+
+$ ~/.local/bin/stack bench
+
+	benchmarking nbodyBaseline/50000000
+	time                 12.40 s    (12.34 s .. 12.44 s)
+	                     1.000 R²   (1.000 R² .. 1.000 R²)
+	mean                 12.39 s    (12.38 s .. 12.40 s)
+	std dev              13.43 ms   (0.0 s .. 15.50 ms)
+	variance introduced by outliers: 19% (moderately inflated)
+
+	benchmarking nbodyCl3/50000000
+	time                 14.85 s    (14.68 s .. 15.03 s)
+	                     1.000 R²   (1.000 R² .. 1.000 R²)
+	mean                 14.81 s    (14.78 s .. 14.84 s)
+	std dev              40.03 ms   (0.0 s .. 44.42 ms)
+	variance introduced by outliers: 19% (moderately inflated)
+
+	benchmarking nbodyAPS/50000000
+	time                 173.7 s    (172.1 s .. 175.9 s)
+	                     1.000 R²   (1.000 R² .. 1.000 R²)
+	mean                 173.7 s    (173.3 s .. 174.0 s)
+	std dev              449.0 ms   (0.0 s .. 518.5 ms)
+	variance introduced by outliers: 19% (moderately inflated)
 
 
 
@@ -203,3 +266,64 @@ $ ~/.local/bin/stack bench
 	variance introduced by outliers: 19% (moderately inflated)
 
 
+
+
+## nightly-2018-05-20 (ghc-8.4.2)
+
+$ ~/.local/bin/stack setup
+
+$ /usr/bin/time -v ~/.local/bin/stack build
+
+	Command being timed: "~/.local/bin/stack build"
+	User time (seconds): 1619.93
+	System time (seconds): 18.03
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 27:08.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 33405700
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 13
+	Minor (reclaiming a frame) page faults: 16254336
+	Voluntary context switches: 165972
+	Involuntary context switches: 4255
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 3587072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+### Results:
+
+* Compile Space: 31.8 GB
+* Compile Time: 27:08.89
+* Tests: Pass
+* Benchmark Results: 
+
+$ ~/.local/bin/stack bench
+
+	benchmarking nbodyBaseline/50000000
+	time                 9.391 s    (9.349 s .. 9.449 s)
+	                     1.000 R²   (1.000 R² .. 1.000 R²)
+	mean                 9.404 s    (9.391 s .. 9.416 s)
+	std dev              15.46 ms   (7.139 ms .. 19.64 ms)
+	variance introduced by outliers: 19% (moderately inflated)
+
+	benchmarking nbodyCl3/50000000
+	time                 10.03 s    (9.935 s .. 10.16 s)
+	                     1.000 R²   (1.000 R² .. 1.000 R²)
+	mean                 10.01 s    (9.979 s .. 10.02 s)
+	std dev              26.84 ms   (10.01 ms .. 37.09 ms)
+	variance introduced by outliers: 19% (moderately inflated)
+
+	benchmarking nbodyAPS/50000000
+	time                 174.1 s    (173.5 s .. 174.6 s)
+	                     1.000 R²   (1.000 R² .. 1.000 R²)
+	mean                 174.1 s    (174.0 s .. 174.2 s)
+	std dev              95.58 ms   (33.88 ms .. 129.8 ms)
+	variance introduced by outliers: 19% (moderately inflated)
