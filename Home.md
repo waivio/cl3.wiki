@@ -237,8 +237,8 @@ $ /usr/bin/time -v ~/.local/bin/stack build
 
 ### Results:
 
-* Compile Space: 32.8 GB (w/o Generics 32.7 GB)
-* Compile Time: 26:40.15 (w/o Generics 25:50.80)
+* Compile Space: 32.8 GB (w/o Generics 32.7 GB, w/-O1 32.8 GB)
+* Compile Time: 26:40.15 (w/o Generics 25:50.80, w/-O1 24:47.84)
 * Tests: Pass
 * Benchmark Results: 
 
