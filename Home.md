@@ -241,10 +241,8 @@ $ /usr/bin/time -v ~/.local/bin/stack build
 * Compile Time: 26:40.15 (w/o Generics 25:50.80, w/-O1 24:47.84, w/-O0 0:07.37)
 * Tests: Pass
 * Benchmark Results: 
-** (with out Generics space w/-O2 32.7 GB, w/-O1 32.8 GB, w/-O0 280 MB)
-***  (with out Generics time w/-O2 25:50.80, w/-O1 24:47.84, w/-O0 0:07.37)
-** (with out Random and Storable w/-O2 32.4 GB)
-*** (with out Random and Storable w/-O2 25:32.65)
+** (with out Generics (Space, Time) w/-O2 (32.7 GB, 25:50.80), w/-O1 (32.8 GB, 24:47.84), w/-O0 (280 MB,  0:07.37))
+** (with out Random and Storable (Space, Time) w/-O2 (32.4 GB, 25:32.65))
 
 $ ~/.local/bin/stack bench
 
