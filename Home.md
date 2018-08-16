@@ -366,3 +366,7 @@ $ /usr/bin/time -v ~/.local/bin/stack build
 
 * Compile Space: 656.6 MB
 * Compile Time: 0:45.68
+* Tests: Pass
+* Benchmark Results: 
+
+$ ~/.local/bin/stack bench
