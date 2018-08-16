@@ -334,54 +334,30 @@ Using cl3-1.0.0.3 and ghc-8.4.2
 
 * Compile Time and Space with "-fno-worker-wrapper":
 
+$ ~/.local/bin/stack setup
+
+$ /usr/bin/time -v ~/.local/bin/stack build
+
 	Command being timed: "/home/waivina/.local/bin/stack build"
-	User time (seconds): 46.66
-	System time (seconds): 0.55
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:47.18
+	User time (seconds): 44.78
+	System time (seconds): 0.66
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.68
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 650164
+	Maximum resident set size (kbytes): 672440
 	Average resident set size (kbytes): 0
-	Major (requiring I/O) page faults: 4
-	Minor (reclaiming a frame) page faults: 301272
-	Voluntary context switches: 6166
-	Involuntary context switches: 86
+	Major (requiring I/O) page faults: 36
+	Minor (reclaiming a frame) page faults: 307319
+	Voluntary context switches: 6703
+	Involuntary context switches: 181
 	Swaps: 0
-	File system inputs: 0
-	File system outputs: 127592
+	File system inputs: 147216
+	File system outputs: 111440
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
-
-* Compile Time and Space with standard -O2:
-
-	Command being timed: "/home/waivina/.local/bin/stack build"
-	User time (seconds): 1913.59
-	System time (seconds): 17.61
-	Percent of CPU this job got: 100%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 32:03.54
-	Average shared text size (kbytes): 0
-	Average unshared data size (kbytes): 0
-	Average stack size (kbytes): 0
-	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 33400204
-	Average resident set size (kbytes): 0
-	Major (requiring I/O) page faults: 6
-	Minor (reclaiming a frame) page faults: 15595699
-	Voluntary context switches: 193866
-	Involuntary context switches: 1040
-	Swaps: 0
-	File system inputs: 0
-	File system outputs: 4358304
-	Socket messages sent: 0
-	Socket messages received: 0
-	Signals delivered: 0
-	Page size (bytes): 4096
-	Exit status: 0
-
-
