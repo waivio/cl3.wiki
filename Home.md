@@ -361,3 +361,8 @@ $ /usr/bin/time -v ~/.local/bin/stack build
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
+
+### Results:
+
+* Compile Space: 656.6 MB
+* Compile Time: 0:45.68
