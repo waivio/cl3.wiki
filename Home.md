@@ -14,7 +14,7 @@ Welcome to the cl3 wiki!
 * lts-11.13 for GHC 8.2.2
 * nightly-2018-05-20 for GHC 8.4.2
 
-## lts-2.22 (GHC 7.8.4)
+## cl3-1.0.0.2 Stack: lts-2.22 (GHC 7.8.4)
 
 $ ~/.local/bin/stack setup
 
@@ -78,7 +78,7 @@ $ ~/.local/bin/stack bench
 
 
 
-## lts-6.35 (GHC 7.10.3)
+## cl3-1.0.0.2 Stack: lts-6.35 (GHC 7.10.3)
 
 $ ~/.local/bin/stack setup
 
@@ -141,7 +141,7 @@ $ ~/.local/bin/stack bench
 
 
 
-## lts-9.21 (GHC 8.0.2)
+## cl3-1.0.0.2 Stack: lts-9.21 (GHC 8.0.2)
 
 $ ~/.local/bin/stack setup
 
@@ -204,7 +204,7 @@ $ ~/.local/bin/stack bench
 
 
 
-## lts-11.13 (GHC 8.2.2)
+## cl3-1.0.0.2 Stack: lts-11.13 (GHC 8.2.2)
 
 $ ~/.local/bin/stack setup
 
@@ -268,7 +268,7 @@ $ ~/.local/bin/stack bench
 
 
 
-## nightly-2018-05-20 (ghc-8.4.2)
+## cl3-1.0.0.2 Stack: nightly-2018-05-20 (ghc-8.4.2)
 
 $ ~/.local/bin/stack setup
 
@@ -328,9 +328,7 @@ $ ~/.local/bin/stack bench
 	std dev              95.58 ms   (33.88 ms .. 129.8 ms)
 	variance introduced by outliers: 19% (moderately inflated)
 
-# Worker/Wrapper Investigation
-
-Using cl3-1.0.0.3 and ghc-8.4.2
+# cl3-1.0.0.3 Stack: nightly-2018-05-20 (ghc-8.4.2) Worker/Wrapper Investigation
 
 * Compile Time and Space with "-fno-worker-wrapper":
 
@@ -370,3 +368,24 @@ $ /usr/bin/time -v ~/.local/bin/stack build
 * Benchmark Results: 
 
 $ ~/.local/bin/stack bench
+
+	benchmarking nbodyBaseline/50000000
+	time                 9.271 s    (9.231 s .. 9.344 s)
+	                     1.000 R²   (1.000 R² .. 1.000 R²)
+	mean                 9.495 s    (9.407 s .. 9.636 s)
+	std dev              133.9 ms   (53.72 ms .. 174.3 ms)
+	variance introduced by outliers: 19% (moderately inflated)
+
+	benchmarking nbodyCl3/50000000
+	time                 10.10 s    (9.797 s .. 10.30 s)
+	                     1.000 R²   (NaN R² .. 1.000 R²)
+	mean                 10.10 s    (10.05 s .. 10.16 s)
+	std dev              58.98 ms   (28.18 ms .. 72.96 ms)
+	variance introduced by outliers: 19% (moderately inflated)
+
+	benchmarking nbodyAPS/50000000
+	time                 178.6 s    (NaN s .. 181.1 s)
+	                     1.000 R²   (1.000 R² .. 1.000 R²)
+	mean                 177.2 s    (175.5 s .. 178.2 s)
+	std dev              1.670 s    (618.8 ms .. 2.283 s)
+	variance introduced by outliers: 19% (moderately inflated)
