@@ -328,7 +328,7 @@ $ ~/.local/bin/stack bench
 	std dev              95.58 ms   (33.88 ms .. 129.8 ms)
 	variance introduced by outliers: 19% (moderately inflated)
 
-# cl3-1.0.0.3 Stack: nightly-2018-05-20 (ghc-8.4.2) Worker/Wrapper Investigation
+## cl3-1.0.0.3 Stack: nightly-2018-05-20 (ghc-8.4.2) Worker/Wrapper Investigation
 
 * Compile Time and Space with "-fno-worker-wrapper":
 
