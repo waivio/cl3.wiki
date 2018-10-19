@@ -389,3 +389,65 @@ $ ~/.local/bin/stack bench
 	mean                 177.2 s    (175.5 s .. 178.2 s)
 	std dev              1.670 s    (618.8 ms .. 2.283 s)
 	variance introduced by outliers: 19% (moderately inflated)
+
+## cl3-1.0.0.4 Stack: lts-12.6 (GHC 8.4.3)
+
+$ ~/.local/bin/stack setup
+
+$ /usr/bin/time -v ~/.local/bin/stack build
+
+	Command being timed: "/home/waivina/.local/bin/stack build"
+	User time (seconds): 84.70
+	System time (seconds): 2.45
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:26.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1414800
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 19
+	Minor (reclaiming a frame) page faults: 1011606
+	Voluntary context switches: 16934
+	Involuntary context switches: 145
+	Swaps: 0
+	File system inputs: 182336
+	File system outputs: 2673456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+
+### Results:
+
+* Compile Space: 1.3 GB
+* Compile Time: 1:26.22
+* Tests: Pass
+* Benchmark: 
+
+$ ~/.local/bin/stack bench
+
+	benchmarking nbodyBaseline/50000000
+	time                 9.465 s    (9.423 s .. 9.498 s)
+	                     1.000 R²   (1.000 R² .. 1.000 R²)
+	mean                 9.479 s    (9.470 s .. 9.488 s)
+	std dev              10.28 ms   (5.337 ms .. 13.14 ms)
+	variance introduced by outliers: 19% (moderately inflated)
+
+	benchmarking nbodyCl3/50000000
+	time                 10.11 s    (9.932 s .. 10.20 s)
+	                     1.000 R²   (1.000 R² .. 1.000 R²)
+	mean                 10.09 s    (10.05 s .. 10.13 s)
+	std dev              44.90 ms   (16.16 ms .. 61.09 ms)
+	variance introduced by outliers: 19% (moderately inflated)
+
+	benchmarking nbodyAPS/50000000
+	time                 184.2 s    (172.7 s .. 189.9 s)
+	                     1.000 R²   (0.999 R² .. 1.000 R²)
+	mean                 184.9 s    (183.4 s .. 186.2 s)
+	std dev              1.838 s    (1.125 s .. 2.202 s)
+	variance introduced by outliers: 19% (moderately inflated)
+
