@@ -6,6 +6,10 @@ Welcome to the cl3 wiki!
 * Link to books and/or other resources for general Clifford Algebra information
 * Make Cl3 parametric over the Floating Point numbers (Perhaps a 2.0 feature after my Posit Library is released)
 
+# To dump GHC Core to a file:
+
+$ ~/.local/bin/stack build --force-dirty --flag cl3:do-no-derived-instances --flag cl3:do-no-random --flag cl3:do-no-storable  --ghc-options '-ddump-simpl -ddump-to-file -fforce-recomp'
+
 # Test Results of Various Stackage Builds
 
 * lts-2.22 for GHC 7.8.4
